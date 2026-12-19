@@ -1,3 +1,22 @@
+"""
+gestor_aventura.py
+------------------------------------------------------------
+Clase principal del Simulador RPG.
+
+Contiene:
+  - Las 10 funciones originales (condicionales, for, while) que
+    resuelven la lógica pura del juego.
+  - 3 funciones nuevas de lógica: curar, calcular_dano_recibido
+    y calcular_costo_entrenamiento.
+  - Funciones de "acción" que conectan esa lógica con el
+    jugador: piden datos por consola y muestran animaciones.
+  - Un bucle principal (jugar) que arma el menú de decisiones.
+
+Requiere los archivos "colores.py", "animaciones.py" y
+"personaje.py" en la misma carpeta (los alumnos solo los
+descargan, no los programan).
+------------------------------------------------------------
+"""
 import random
 
 from colores import Color, texto
